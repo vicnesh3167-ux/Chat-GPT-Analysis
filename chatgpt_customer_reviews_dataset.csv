@@ -1,0 +1,301 @@
+﻿Review_ID,Review_Date,Rating,Review_Text,Platform,App_Version,Mentioned_Feature,Helpful_Votes
+R0001,"Apr 15, 2025",,"It is a useful tool, although I still check important answers elsewhere. It is a decent option among AI tools.",Web,1.2026.10,brainstorming,37
+R0002,2026-07-29,5,"ChatGPT saves me hours when drafting emails and reports. Overall, this has improved my productivity.",Web,Web,speed,14
+R0003,"Jun 13, 2025",4,It is a useful study partner for summarizing lessons and creating practice questions.,iOS,1.2026.11,writing assistance,13
+R0004,11/09/2026,1,The free version has too many restrictions for regular use. This makes it difficult to rely on it.,Web,Web,response quality,34
+R0005,26/09/2026,5,I like how quickly it gives ideas and different ways to approach a problem.,Web,1.2026.10,ease of use,2
+R0006,25/01/2026,5,The experience is average; it depends on the type of question.,iOS,1.2026.11,brainstorming,23
+R0007,"Jun 25, 2025",5,I appreciate that it can explain an answer step by step.,Android,Web,learning support,24
+R0008,2025-02-27,4,I appreciate that it can explain an answer step by step.,iOS,Web,speed,17
+R0009,"Feb 10, 2026",4,The ability to analyze files has made my workflow much easier. I would recommend it to students and professionals.,iOS,1.2026.11,voice mode,15
+R0010,13/02/2026,1,I dislike that conversations are not always easy to organize.,Android,Web,response quality,5
+R0011,,1,I keep reaching usage limits when I need the tool for work.,iOS,Web,app performance,33
+R0012,"Apr 28, 2025",4,  It helps me improve the tone and grammar of my writing.  ,iOS,1.2026.12,writing assistance,7
+R0013,"Jul 02, 2025",5,I use it every day for brainstorming and organizing my work.,Web,1.2026.12,ease of use,40
+R0014,"Jan 01, 2025",5,The interface is simple and the responses are usually relevant. I hope the team keeps improving it.,Android,1.2026.10,coding help,23
+R0015,2025-03-22,1,"File uploads fail sometimes, which interrupts my work.",Android,1.2026.11,context handling,8
+R0016,"Jul 07, 2026",3,It is neither essential nor disappointing for my current needs.,Web,1.2026.12,pricing,25
+R0017,07/03/2025,1,It sometimes misunderstands context from earlier messages. I hope these issues are fixed soon.,Web,1.2026.11,organization,37
+R0018,2025-12-05,4,"The explanations are clear and help me understand difficult topics. Overall, this has improved my productivity.",iOS,Web,writing assistance,13
+R0019,2026-02-21,3,"The latest update changed a few things, and I am still getting used to it.",Web,Web,brainstorming,22
+R0020,2026-10-24,4,,Web,1.2026.12,writing assistance,6
+R0021,2026-04-19,5,The interface is simple and the responses are usually relevant. I would recommend it to students and professionals.,Android,Web,coding help,35
+R0022,2025-08-31,3,I appreciate that it can explain an answer step by step.,iOS,1.2026.11,writing assistance,25
+R0023,20/10/2025,1,The app freezes occasionally and I have to restart it. This makes it difficult to rely on it.,Web,Web,response quality,9
+R0024,2025-02-28,3,The interface is simple and the responses are usually relevant.,Web,1.2026.11,writing assistance,3
+R0025,2026-11-23,3,I keep reaching usage limits when I need the tool for work.,Web,1.2026.11,usage limits,37
+R0026,"Jul 29, 2025",3,"The latest update changed a few things, and I am still getting used to it.",Android,1.2026.12,app performance,25
+R0027,2025-03-16,5,I appreciate that it can explain an answer step by step.,Web,1.2026.10,voice mode,4
+R0028,08/09/2025,3,It is neither essential nor disappointing for my current needs.,iOS,1.2026.12,context handling,39
+R0029,,2,It sometimes misunderstands context from earlier messages.,Android,1.2026.11,file uploads,17
+R0030,"Sep 28, 2025",4,The interface is simple and the responses are usually relevant.,Android,1.2026.10,speed,40
+R0031,15/10/2026,5,  It is a useful study partner for summarizing lessons and creating practice questions.  ,iOS,Web,voice mode,35
+R0032,"Aug 20, 2026",4,The explanations are clear and help me understand difficult topics. I would recommend it to students and professionals.,Android,1.2026.10,coding help,19
+R0033,2026-11-14,4,ChatGPT saves me hours when drafting emails and reports.,Web,Web,speed,39
+R0034,2025-01-26,3,Recent responses feel repetitive and do not always follow my instructions.,iOS,Web,app performance,42
+R0035,2026-04-27,1,Recent responses feel repetitive and do not always follow my instructions. I hope these issues are fixed soon.,iOS,1.2026.12,usage limits,19
+R0036,13/03/2025,1,Recent responses feel repetitive and do not always follow my instructions. This makes it difficult to rely on it.,Web,Web,context handling,43
+R0037,"Jul 02, 2025",1,I dislike that conversations are not always easy to organize. This makes it difficult to rely on it.,iOS,1.2026.10,accuracy,6
+R0038,29/04/2025,4,"It can help with simple tasks, but complex requests need follow-up prompts. It is a decent option among AI tools.",Android,1.2026.12,app performance,2
+R0039,12/11/2026,3,"It is a useful tool, although I still check important answers elsewhere. I will continue using it for selected tasks.",Web,1.2026.10,file analysis,46
+R0040,"Oct 30, 2025",1,I dislike that conversations are not always easy to organize. The experience needs to be more consistent.,iOS,Web,response quality,43
+R0041,08/11/2025,2,The app freezes occasionally and I have to restart it. I hope these issues are fixed soon.,Web,1.2026.12,file uploads,29
+R0042,"Jun 23, 2025",5,I appreciate that it can explain an answer step by step.,Web,1.2026.12,brainstorming,5
+R0043,2025-05-31,2,Recent responses feel repetitive and do not always follow my instructions.,iOS,1.2026.10,context handling,29
+R0044,"Jun 01, 2025",5,"I appreciate that it can explain an answer step by step. Overall, this has improved my productivity.",Android,Web,file analysis,14
+R0045,05/05/2025,5,"The product is convenient for learning, planning, and everyday questions.",iOS,1.2026.12,writing assistance,48
+R0046,16/07/2026,3,The response quality varies a lot between sessions.,Web,Web,response quality,28
+R0047,18/06/2026,4,,iOS,Web,ease of use,4
+R0048,2025-03-24,3,"Some features are helpful, but I have not explored all of them.",iOS,1.2026.11,app performance,45
+R0049,07/03/2026,5,"I like how quickly it gives ideas and different ways to approach a problem. Overall, this has improved my productivity.",Web,1.2026.10,brainstorming,48
+R0050,"Mar 06, 2026",2,I have mixed experiences with accuracy and response speed. There is room for improvement.,Web,1.2026.11,context handling,31
+R0051,"Feb 19, 2026",5,I like how quickly it gives ideas and different ways to approach a problem. I hope the team keeps improving it.,iOS,1.2026.11,file analysis,39
+R0052,19/05/2025,3,The interface is straightforward and the main features are easy to find. There is room for improvement.,iOS,Web,writing assistance,20
+R0053,2025-09-16,5,"The coding help is excellent, especially when I need an example to get started. I would recommend it to students and professionals.",Web,1.2026.10,file analysis,22
+R0054,2025-09-11,4,The explanations are clear and help me understand difficult topics.,Web,1.2026.11,writing assistance,15
+R0055,2026-01-13,5,I appreciate that it can explain an answer step by step. I would recommend it to students and professionals.,Web,1.2026.10,speed,10
+R0056,20/01/2026,2,I keep reaching usage limits when I need the tool for work.,Android,1.2026.10,file uploads,37
+R0057,2026-09-07,3,"Some features are helpful, but I have not explored all of them.",Web,1.2026.10,usage limits,22
+R0058,2026-05-17,2,"It can help with simple tasks, but complex requests need follow-up prompts. There is room for improvement.",iOS,Web,app performance,45
+R0059,06/07/2026,4,I use it every day for brainstorming and organizing my work.,Web,1.2026.12,ease of use,20
+R0060,"Aug 07, 2026",1,I keep reaching usage limits when I need the tool for work. This makes it difficult to rely on it.,iOS,1.2026.10,organization,31
+R0061,15/12/2025,2,The app freezes occasionally and I have to restart it.,Web,1.2026.12,pricing,35
+R0062,09/12/2026,5,"The interface is simple and the responses are usually relevant. Overall, this has improved my productivity.",iOS,Web,file analysis,1
+R0063,13/01/2026,5,The interface is simple and the responses are usually relevant. I hope the team keeps improving it.,iOS,Web,speed,47
+R0064,"May 04, 2025",4,"It can help with simple tasks, but complex requests need follow-up prompts. I will continue using it for selected tasks.",Android,1.2026.11,accuracy,12
+R0065,18/07/2025,5,The voice conversation feature makes asking questions feel natural.,Android,1.2026.12,ease of use,0
+R0066,2026-12-16,3,I use it occasionally when I need a quick starting point.,iOS,1.2026.10,learning support,0
+R0067,16/09/2025,3,  I have mixed experiences with accuracy and response speed. I will continue using it for selected tasks.  ,Android,Web,app performance,31
+R0068,2025-11-08,4,I appreciate that it can explain an answer step by step. I hope the team keeps improving it.,Android,Web,coding help,38
+R0069,"Nov 01, 2025",3,"The latest update changed a few things, and I am still getting used to it. There is room for improvement.",iOS,1.2026.10,file uploads,39
+R0070,"Sep 28, 2025",3,I keep reaching usage limits when I need the tool for work.,Android,1.2026.11,context handling,35
+R0071,"Oct 23, 2025",5,"ChatGPT saves me hours when drafting emails and reports. Overall, this has improved my productivity.",iOS,1.2026.10,brainstorming,43
+R0072,"Aug 19, 2025",4,It is a useful study partner for summarizing lessons and creating practice questions. I hope the team keeps improving it.,iOS,1.2026.11,speed,4
+R0073,07/12/2026,5,  It is a useful study partner for summarizing lessons and creating practice questions. I would recommend it to students and professionals.  ,iOS,Web,ease of use,28
+R0074,2025-01-27,4,ChatGPT saves me hours when drafting emails and reports.,Web,1.2026.10,voice mode,48
+R0075,29/03/2026,3,The experience is average; it depends on the type of question. It is a decent option among AI tools.,Web,Web,voice mode,40
+R0076,2025-04-18,2,  I keep reaching usage limits when I need the tool for work. The experience needs to be more consistent.  ,Web,Web,response quality,18
+R0077,16/09/2025,4,The interface is straightforward and the main features are easy to find. There is room for improvement.,iOS,1.2026.10,learning support,42
+R0078,"May 26, 2026",2,The mobile app drains my battery and can be slow to load. The experience needs to be more consistent.,Android,1.2026.11,context handling,17
+R0079,2026-09-16,3,The experience is average; it depends on the type of question. It is a decent option among AI tools.,iOS,1.2026.10,organization,35
+R0080,2026-10-26,3,"The interface is simple and the responses are usually relevant. Overall, this has improved my productivity.",Web,1.2026.12,learning support,32
+R0081,29/05/2025,4,The interface is straightforward and the main features are easy to find. It is a decent option among AI tools.,Web,1.2026.11,organization,4
+R0082,"Oct 17, 2025",5,I like how quickly it gives ideas and different ways to approach a problem.,Web,Web,ease of use,9
+R0083,"Jul 13, 2025",5,The voice conversation feature makes asking questions feel natural. I would recommend it to students and professionals.,iOS,1.2026.11,file analysis,26
+R0084,2026-10-30,5,"The product is convenient for learning, planning, and everyday questions. I hope the team keeps improving it.",Android,1.2026.11,file analysis,32
+R0085,"Jan 16, 2025",3,The free version has too many restrictions for regular use. This makes it difficult to rely on it.,Web,1.2026.11,organization,4
+R0086,"Dec 03, 2025",5,It is a useful study partner for summarizing lessons and creating practice questions.,iOS,1.2026.12,file analysis,40
+R0087,"Aug 29, 2025",4,I have mixed experiences with accuracy and response speed.,iOS,1.2026.11,learning support,47
+R0088,2025-11-03,4,The explanations are clear and help me understand difficult topics. I hope the team keeps improving it.,Android,1.2026.12,learning support,22
+R0089,2025-07-04,5,I use it every day for brainstorming and organizing my work.,Web,Web,file analysis,39
+R0090,18/09/2025,4,,Android,Web,ease of use,18
+R0091,"Nov 03, 2025",2,  I use it occasionally when I need a quick starting point.  ,Web,1.2026.12,context handling,29
+R0092,09/08/2026,4,Recent responses feel repetitive and do not always follow my instructions. This makes it difficult to rely on it.,Web,1.2026.12,organization,1
+R0093,"Dec 04, 2026",2,It sometimes misunderstands context from earlier messages.,Web,Web,accuracy,18
+R0094,28/09/2026,2,Recent responses feel repetitive and do not always follow my instructions. I hope these issues are fixed soon.,Web,1.2026.11,pricing,40
+R0095,"Feb 04, 2025",4,I appreciate that it can explain an answer step by step.,Android,1.2026.10,ease of use,18
+R0096,"Jan 10, 2026",5,I like how quickly it gives ideas and different ways to approach a problem.,iOS,1.2026.11,coding help,16
+R0097,2025-12-13,4,,Android,1.2026.11,file uploads,48
+R0098,25/07/2026,2,It sometimes misunderstands context from earlier messages.,iOS,1.2026.10,response quality,16
+R0099,16/10/2026,3,I have mixed experiences with accuracy and response speed.,Android,Web,accuracy,1
+R0100,13/10/2026,3,It is neither essential nor disappointing for my current needs.,iOS,Web,brainstorming,7
+R0101,2026-07-05,5,"ChatGPT saves me hours when drafting emails and reports. Overall, this has improved my productivity.",iOS,Web,brainstorming,37
+R0102,23/09/2026,3,The app freezes occasionally and I have to restart it.,iOS,1.2026.10,usage limits,44
+R0103,"Apr 12, 2025",5,The voice conversation feature makes asking questions feel natural.,Web,1.2026.12,speed,3
+R0104,"Oct 20, 2026",,"The interface is simple and the responses are usually relevant. Overall, this has improved my productivity.",Android,1.2026.10,brainstorming,21
+R0105,"Aug 01, 2025",4,I use it every day for brainstorming and organizing my work. I hope the team keeps improving it.,Android,1.2026.12,speed,9
+R0106,08/07/2026,1,The response quality varies a lot between sessions.,Android,1.2026.10,app performance,8
+R0107,"May 10, 2025",5,"The interface is simple and the responses are usually relevant. Overall, this has improved my productivity.",Android,1.2026.10,writing assistance,30
+R0108,2026-09-22,5,"The coding help is excellent, especially when I need an example to get started. Overall, this has improved my productivity.",Web,1.2026.12,learning support,29
+R0109,"Mar 13, 2026",2,"It is a useful tool, although I still check important answers elsewhere.",Web,Web,organization,4
+R0110,"Oct 11, 2026",2,The free version has too many restrictions for regular use. The experience needs to be more consistent.,iOS,Web,usage limits,38
+R0111,"Apr 28, 2025",3,I have mixed experiences with accuracy and response speed. It is a decent option among AI tools.,Web,1.2026.11,pricing,27
+R0112,08/04/2025,5,The interface is simple and the responses are usually relevant. I hope the team keeps improving it.,Web,1.2026.12,brainstorming,23
+R0113,,3,It sometimes misunderstands context from earlier messages. I hope these issues are fixed soon.,Web,1.2026.12,usage limits,8
+R0114,25/02/2026,4,"The latest update changed a few things, and I am still getting used to it.",iOS,1.2026.10,app performance,18
+R0115,2025-08-18,3,"It can help with simple tasks, but complex requests need follow-up prompts. There is room for improvement.",Web,1.2026.12,file analysis,7
+R0116,"Sep 29, 2026",1,The response quality varies a lot between sessions.,Web,1.2026.10,response quality,38
+R0117,14/12/2025,1,Subscription pricing feels high for the features I use. This makes it difficult to rely on it.,Android,Web,app performance,4
+R0118,09/08/2025,3,I appreciate that it can explain an answer step by step.,iOS,1.2026.11,learning support,23
+R0119,2025-06-09,4,"The coding help is excellent, especially when I need an example to get started.",Android,1.2026.10,learning support,17
+R0120,,5,"I like how quickly it gives ideas and different ways to approach a problem. Overall, this has improved my productivity.",Android,1.2026.12,brainstorming,43
+R0121,2026-09-06,3,I have mixed experiences with accuracy and response speed. There is room for improvement.,iOS,1.2026.11,usage limits,8
+R0122,2025-06-29,1,"File uploads fail sometimes, which interrupts my work. This makes it difficult to rely on it.",Web,1.2026.11,accuracy,32
+R0123,21/03/2025,2,"It can help with simple tasks, but complex requests need follow-up prompts. There is room for improvement.",Web,Web,learning support,45
+R0124,"Jun 25, 2025",3,The experience is average; it depends on the type of question.,Web,1.2026.12,writing assistance,5
+R0125,"Nov 14, 2025",5,The explanations are clear and help me understand difficult topics. I would recommend it to students and professionals.,iOS,1.2026.11,file analysis,4
+R0126,24/12/2025,5,The explanations are clear and help me understand difficult topics.,Web,1.2026.11,speed,15
+R0127,2026-11-03,5,It is a useful study partner for summarizing lessons and creating practice questions.,Web,Web,coding help,29
+R0128,05/10/2026,2,The response quality varies a lot between sessions.,Android,Web,pricing,28
+R0129,18/04/2026,3,The experience is average; it depends on the type of question. There is room for improvement.,iOS,1.2026.12,context handling,4
+R0130,12/02/2025,3,The app works as expected for basic questions and short summaries. It is a decent option among AI tools.,Web,1.2026.11,file uploads,20
+R0131,"Mar 28, 2025",3,It is neither essential nor disappointing for my current needs. There is room for improvement.,Android,1.2026.11,learning support,45
+R0132,01/02/2026,5,The voice conversation feature makes asking questions feel natural. I would recommend it to students and professionals.,Web,1.2026.10,coding help,40
+R0133,"Nov 04, 2026",3,The app works as expected for basic questions and short summaries. It is a decent option among AI tools.,iOS,1.2026.10,file uploads,37
+R0134,28/03/2025,3,"It can help with simple tasks, but complex requests need follow-up prompts. It is a decent option among AI tools.",Web,1.2026.12,file uploads,8
+R0135,07/01/2026,3,It is neither essential nor disappointing for my current needs. I will continue using it for selected tasks.,Android,1.2026.12,pricing,31
+R0136,"Apr 14, 2025",5,I use it every day for brainstorming and organizing my work.,Web,1.2026.10,ease of use,42
+R0137,"Dec 11, 2026",5,"The ability to analyze files has made my workflow much easier. Overall, this has improved my productivity.",Android,Web,file analysis,2
+R0138,2026-04-05,4,I appreciate that it can explain an answer step by step.,iOS,Web,brainstorming,12
+R0139,"Jan 27, 2026",3,The ability to analyze files has made my workflow much easier.,Android,1.2026.11,brainstorming,38
+R0140,2026-07-22,5,It is a useful study partner for summarizing lessons and creating practice questions.,Web,1.2026.10,brainstorming,18
+R0141,2025-04-04,5,I use it every day for brainstorming and organizing my work.,iOS,1.2026.10,coding help,26
+R0142,2026-01-19,5,It helps me improve the tone and grammar of my writing.,Android,1.2026.12,file analysis,9
+R0143,"May 23, 2025",4,It is a useful study partner for summarizing lessons and creating practice questions.,Web,1.2026.10,brainstorming,5
+R0144,01/09/2025,4,The interface is simple and the responses are usually relevant. I would recommend it to students and professionals.,Android,Web,file analysis,40
+R0145,"Jan 17, 2025",1,The mobile app drains my battery and can be slow to load.,Android,1.2026.11,organization,18
+R0146,"Mar 29, 2025",5,The ability to analyze files has made my workflow much easier. I hope the team keeps improving it.,Android,1.2026.10,file analysis,24
+R0147,2026-01-01,2,The answers sometimes sound confident but contain incorrect information. I hope these issues are fixed soon.,Web,1.2026.10,pricing,37
+R0148,"Jun 29, 2025",1,The free version has too many restrictions for regular use. The experience needs to be more consistent.,Web,Web,pricing,40
+R0149,2025-02-14,5,"I use it every day for brainstorming and organizing my work. Overall, this has improved my productivity.",iOS,1.2026.12,brainstorming,32
+R0150,15/07/2025,5,It helps me improve the tone and grammar of my writing.,Android,1.2026.12,writing assistance,17
+R0151,31/01/2026,5,"The coding help is excellent, especially when I need an example to get started.",iOS,Web,file analysis,23
+R0152,22/03/2025,1,I dislike that conversations are not always easy to organize.,Android,1.2026.12,usage limits,20
+R0153,2026-03-13,4,"The coding help is excellent, especially when I need an example to get started. I hope the team keeps improving it.",iOS,Web,ease of use,2
+R0154,"Mar 18, 2025",2,The free version has too many restrictions for regular use. I hope these issues are fixed soon.,iOS,1.2026.11,response quality,1
+R0155,"Aug 30, 2025",4,"The ability to analyze files has made my workflow much easier. Overall, this has improved my productivity.",iOS,1.2026.10,brainstorming,38
+R0156,2026-08-11,4,"The voice conversation feature makes asking questions feel natural. Overall, this has improved my productivity.",iOS,1.2026.12,voice mode,41
+R0157,2026-07-30,5,The explanations are clear and help me understand difficult topics. I would recommend it to students and professionals.,iOS,Web,coding help,13
+R0158,17/03/2025,2,"File uploads fail sometimes, which interrupts my work. I hope these issues are fixed soon.",Web,Web,organization,5
+R0159,2025-11-04,2,,Web,1.2026.11,usage limits,23
+R0160,27/01/2025,3,The explanations are clear and help me understand difficult topics. I would recommend it to students and professionals.,iOS,Web,coding help,35
+R0161,"May 06, 2026",5,The explanations are clear and help me understand difficult topics.,iOS,1.2026.10,file analysis,8
+R0162,2025-12-19,1,It sometimes misunderstands context from earlier messages.,Web,1.2026.11,organization,8
+R0163,"Nov 27, 2025",4,"ChatGPT saves me hours when drafting emails and reports. Overall, this has improved my productivity.",Web,1.2026.12,coding help,5
+R0164,"Sep 22, 2026",3,I appreciate that it can explain an answer step by step. I would recommend it to students and professionals.,Web,1.2026.11,ease of use,37
+R0165,2026-08-01,1,The app freezes occasionally and I have to restart it.,Android,1.2026.10,pricing,2
+R0166,"Mar 03, 2026",1,  The response quality varies a lot between sessions.  ,iOS,1.2026.12,context handling,41
+R0167,2026-12-07,1,The mobile app drains my battery and can be slow to load. I hope these issues are fixed soon.,iOS,Web,response quality,29
+R0168,20/12/2025,5,The ability to analyze files has made my workflow much easier.,iOS,1.2026.10,voice mode,20
+R0169,25/10/2025,5,"The explanations are clear and help me understand difficult topics. Overall, this has improved my productivity.",iOS,1.2026.11,speed,10
+R0170,"May 26, 2026",,The response quality varies a lot between sessions.,iOS,Web,context handling,1
+R0171,2025-02-19,5,I like how quickly it gives ideas and different ways to approach a problem. I would recommend it to students and professionals.,Web,Web,speed,18
+R0172,17/02/2026,3,The app works as expected for basic questions and short summaries.,Android,1.2026.11,accuracy,23
+R0173,"Oct 14, 2025",3,The app works as expected for basic questions and short summaries.,Android,1.2026.11,response quality,6
+R0174,"Jul 23, 2025",5,"The coding help is excellent, especially when I need an example to get started.",Web,1.2026.10,voice mode,2
+R0175,"Sep 13, 2026",5,"  The product is convenient for learning, planning, and everyday questions. Overall, this has improved my productivity.  ",Web,1.2026.12,brainstorming,10
+R0176,"Jun 04, 2026",4,The ability to analyze files has made my workflow much easier.,Web,1.2026.12,ease of use,30
+R0177,21/08/2026,1,The free version has too many restrictions for regular use.,Web,1.2026.10,usage limits,38
+R0178,21/08/2026,4,I appreciate that it can explain an answer step by step.,Web,Web,speed,9
+R0179,18/11/2025,1,Recent responses feel repetitive and do not always follow my instructions. This makes it difficult to rely on it.,Web,1.2026.11,usage limits,26
+R0180,2026-06-16,4,The ability to analyze files has made my workflow much easier.,Web,Web,writing assistance,33
+R0181,"Nov 29, 2026",5,I use it every day for brainstorming and organizing my work. I hope the team keeps improving it.,iOS,Web,voice mode,12
+R0182,01/11/2025,2,"File uploads fail sometimes, which interrupts my work.",Web,Web,context handling,20
+R0183,"Nov 24, 2026",4,It helps me improve the tone and grammar of my writing. I hope the team keeps improving it.,iOS,1.2026.12,ease of use,9
+R0184,03/11/2026,3,It is a useful study partner for summarizing lessons and creating practice questions. I would recommend it to students and professionals.,Android,1.2026.11,learning support,34
+R0185,2026-08-24,4,It helps me improve the tone and grammar of my writing. I hope the team keeps improving it.,Web,1.2026.11,coding help,40
+R0186,"Jan 06, 2025",5,"The explanations are clear and help me understand difficult topics. Overall, this has improved my productivity.",Android,Web,brainstorming,41
+R0187,22/10/2025,2,The mobile app drains my battery and can be slow to load.,Android,1.2026.10,context handling,41
+R0188,29/06/2025,4,It is neither essential nor disappointing for my current needs.,Android,1.2026.10,learning support,25
+R0189,10/01/2025,3,The app freezes occasionally and I have to restart it.,Android,1.2026.12,file uploads,18
+R0190,"May 18, 2025",5,I appreciate that it can explain an answer step by step.,Android,1.2026.10,brainstorming,21
+R0191,"Oct 30, 2025",4,The voice conversation feature makes asking questions feel natural. I would recommend it to students and professionals.,Android,1.2026.11,coding help,39
+R0192,2025-04-08,3,It gives outdated information unless I verify everything myself. The experience needs to be more consistent.,iOS,1.2026.12,pricing,15
+R0193,"Nov 06, 2025",5,I like how quickly it gives ideas and different ways to approach a problem.,Android,1.2026.12,ease of use,41
+R0194,"Feb 20, 2026",5,"The interface is simple and the responses are usually relevant. Overall, this has improved my productivity.",Web,1.2026.12,learning support,44
+R0195,2026-05-05,5,"It is a useful study partner for summarizing lessons and creating practice questions. Overall, this has improved my productivity.",Web,1.2026.12,speed,26
+R0196,"Nov 28, 2026",4,I have mixed experiences with accuracy and response speed.,Android,Web,file analysis,33
+R0197,2026-06-02,4,The app works as expected for basic questions and short summaries. It is a decent option among AI tools.,Android,1.2026.11,speed,20
+R0198,2026-05-16,1,The mobile app drains my battery and can be slow to load.,iOS,1.2026.10,context handling,29
+R0199,20/11/2026,5,I like how quickly it gives ideas and different ways to approach a problem.,iOS,1.2026.12,writing assistance,0
+R0200,2026-07-09,1,The response quality varies a lot between sessions. I hope these issues are fixed soon.,Android,Web,response quality,2
+R0201,05/04/2026,4,I use it every day for brainstorming and organizing my work. I would recommend it to students and professionals.,Web,1.2026.11,file analysis,41
+R0202,2025-08-17,1,I keep reaching usage limits when I need the tool for work. The experience needs to be more consistent.,iOS,Web,response quality,43
+R0203,08/06/2025,3,The interface is straightforward and the main features are easy to find. There is room for improvement.,Web,1.2026.10,brainstorming,2
+R0204,"Apr 14, 2025",2,It gives outdated information unless I verify everything myself. I hope these issues are fixed soon.,Web,1.2026.10,accuracy,15
+R0205,2025-02-27,2,It gives outdated information unless I verify everything myself.,iOS,1.2026.11,context handling,46
+R0206,"Nov 08, 2026",3,"The latest update changed a few things, and I am still getting used to it. I will continue using it for selected tasks.",iOS,1.2026.12,app performance,3
+R0207,"Mar 14, 2026",4,"The latest update changed a few things, and I am still getting used to it.",iOS,Web,voice mode,33
+R0208,2026-04-30,5,I like how quickly it gives ideas and different ways to approach a problem. I hope the team keeps improving it.,iOS,1.2026.11,ease of use,29
+R0209,18/05/2025,2,I dislike that conversations are not always easy to organize.,Android,1.2026.12,response quality,41
+R0210,22/02/2025,4,"The voice conversation feature makes asking questions feel natural. Overall, this has improved my productivity.",Web,1.2026.10,learning support,4
+R0211,2025-11-07,4,The ability to analyze files has made my workflow much easier. I would recommend it to students and professionals.,Android,1.2026.10,speed,47
+R0212,20/07/2026,3,The mobile app drains my battery and can be slow to load. I hope these issues are fixed soon.,iOS,Web,context handling,34
+R0213,26/04/2026,3,The experience is average; it depends on the type of question. It is a decent option among AI tools.,iOS,1.2026.12,organization,26
+R0214,"Aug 17, 2026",4,The interface is simple and the responses are usually relevant. I hope the team keeps improving it.,Android,1.2026.11,writing assistance,21
+R0215,03/12/2026,4,The ability to analyze files has made my workflow much easier.,iOS,Web,brainstorming,29
+R0216,2026-10-20,5,"The coding help is excellent, especially when I need an example to get started. I hope the team keeps improving it.",Android,1.2026.10,brainstorming,48
+R0217,2025-01-10,4,"I use it every day for brainstorming and organizing my work. Overall, this has improved my productivity.",iOS,1.2026.10,speed,39
+R0218,19/07/2026,4,"The latest update changed a few things, and I am still getting used to it. It is a decent option among AI tools.",Web,1.2026.12,organization,34
+R0219,2025-07-03,2,The answers sometimes sound confident but contain incorrect information.,Web,1.2026.11,response quality,15
+R0220,22/03/2025,5,It helps me improve the tone and grammar of my writing. I would recommend it to students and professionals.,iOS,1.2026.11,voice mode,44
+R0221,2026-10-28,4,I appreciate that it can explain an answer step by step.,iOS,Web,learning support,35
+R0222,23/10/2026,5,I appreciate that it can explain an answer step by step. I would recommend it to students and professionals.,Android,1.2026.10,coding help,14
+R0223,02/12/2026,4,"The product is convenient for learning, planning, and everyday questions. Overall, this has improved my productivity.",Web,1.2026.10,brainstorming,11
+R0224,2026-02-12,1,The free version has too many restrictions for regular use.,Web,1.2026.11,context handling,36
+R0225,"May 24, 2025",2,It gives outdated information unless I verify everything myself. The experience needs to be more consistent.,Web,1.2026.12,pricing,3
+R0226,"Sep 21, 2026",4,The interface is simple and the responses are usually relevant.,iOS,1.2026.10,voice mode,40
+R0227,20/01/2026,5,The voice conversation feature makes asking questions feel natural.,Web,Web,voice mode,5
+R0228,"Jan 25, 2026",3,"File uploads fail sometimes, which interrupts my work. I hope these issues are fixed soon.",Android,Web,usage limits,20
+R0229,2025-04-15,5,The explanations are clear and help me understand difficult topics. I would recommend it to students and professionals.,iOS,Web,ease of use,35
+R0230,"Sep 04, 2026",3,The interface is straightforward and the main features are easy to find. I will continue using it for selected tasks.,iOS,1.2026.10,coding help,18
+R0231,"Jun 23, 2025",4,The explanations are clear and help me understand difficult topics.,Android,1.2026.12,speed,19
+R0232,2026-05-11,5,I use it every day for brainstorming and organizing my work. I would recommend it to students and professionals.,Android,Web,file analysis,38
+R0233,"Dec 07, 2025",3,I have mixed experiences with accuracy and response speed. There is room for improvement.,iOS,Web,usage limits,21
+R0234,2026-12-13,3,I appreciate that it can explain an answer step by step. I hope the team keeps improving it.,Android,Web,coding help,20
+R0235,07/02/2026,4,"The product is convenient for learning, planning, and everyday questions. I would recommend it to students and professionals.",Web,1.2026.11,speed,37
+R0236,"Apr 18, 2026",2,The app freezes occasionally and I have to restart it.,iOS,1.2026.10,accuracy,26
+R0237,10/03/2026,3,I use it occasionally when I need a quick starting point. I will continue using it for selected tasks.,Web,Web,brainstorming,37
+R0238,"Dec 20, 2026",4,It helps me improve the tone and grammar of my writing. I would recommend it to students and professionals.,Android,1.2026.10,file analysis,15
+R0239,"Oct 23, 2026",3,"It can help with simple tasks, but complex requests need follow-up prompts.",iOS,Web,learning support,6
+R0240,"Apr 20, 2026",5,It is a useful study partner for summarizing lessons and creating practice questions. I would recommend it to students and professionals.,Web,1.2026.11,speed,22
+R0241,2025-03-29,1,The mobile app drains my battery and can be slow to load.,Web,1.2026.11,response quality,22
+R0242,"Mar 25, 2026",4,"The voice conversation feature makes asking questions feel natural. Overall, this has improved my productivity.",iOS,1.2026.10,brainstorming,19
+R0243,2026-11-25,5,"The product is convenient for learning, planning, and everyday questions.",Web,1.2026.11,voice mode,33
+R0244,26/08/2025,5,I use it every day for brainstorming and organizing my work.,Android,Web,file analysis,25
+R0245,2026-02-03,,The ability to analyze files has made my workflow much easier.,Android,1.2026.12,brainstorming,48
+R0246,2026-04-14,3,The app works as expected for basic questions and short summaries. I will continue using it for selected tasks.,iOS,1.2026.12,voice mode,38
+R0247,2026-09-25,5,I like how quickly it gives ideas and different ways to approach a problem. I would recommend it to students and professionals.,Web,1.2026.12,voice mode,39
+R0248,"Jan 18, 2026",3,I use it occasionally when I need a quick starting point. I will continue using it for selected tasks.,iOS,Web,brainstorming,38
+R0249,"Dec 12, 2026",5,I like how quickly it gives ideas and different ways to approach a problem.,Android,1.2026.11,brainstorming,31
+R0250,2026-01-03,5,I use it every day for brainstorming and organizing my work.,Android,Web,brainstorming,35
+R0251,2026-05-16,5,The voice conversation feature makes asking questions feel natural. I would recommend it to students and professionals.,Android,1.2026.11,brainstorming,18
+R0252,"Aug 03, 2026",5,,iOS,1.2026.10,coding help,36
+R0253,"Mar 28, 2026",4,,iOS,1.2026.10,voice mode,47
+R0254,31/03/2025,1,Recent responses feel repetitive and do not always follow my instructions. This makes it difficult to rely on it.,Android,1.2026.11,accuracy,13
+R0255,2025-07-31,2,The response quality varies a lot between sessions. I hope these issues are fixed soon.,Web,1.2026.12,response quality,34
+R0256,"Jun 11, 2026",5,It helps me improve the tone and grammar of my writing. I would recommend it to students and professionals.,Android,Web,ease of use,3
+R0257,2025-11-26,1,It sometimes misunderstands context from earlier messages. The experience needs to be more consistent.,Web,Web,app performance,31
+R0258,2026-10-11,5,"I appreciate that it can explain an answer step by step. Overall, this has improved my productivity.",Web,1.2026.12,file analysis,44
+R0259,"Apr 06, 2025",2,The free version has too many restrictions for regular use. I hope these issues are fixed soon.,Web,1.2026.12,organization,4
+R0260,22/05/2026,1,It gives outdated information unless I verify everything myself.,iOS,1.2026.12,response quality,35
+R0261,2025-02-19,4,"The latest update changed a few things, and I am still getting used to it.",iOS,1.2026.10,app performance,7
+R0262,2026-03-15,2,The app freezes occasionally and I have to restart it.,Android,1.2026.12,accuracy,10
+R0263,"Nov 12, 2026",1,"File uploads fail sometimes, which interrupts my work. This makes it difficult to rely on it.",iOS,1.2026.12,pricing,46
+R0264,2025-01-02,3,"Some features are helpful, but I have not explored all of them.",Android,1.2026.11,coding help,33
+R0265,"Mar 09, 2026",2,"It is a useful tool, although I still check important answers elsewhere.",Android,1.2026.11,app performance,24
+R0266,21/05/2025,5,The explanations are clear and help me understand difficult topics.,Android,1.2026.11,voice mode,4
+R0267,"Aug 07, 2025",3,"It is a useful tool, although I still check important answers elsewhere. It is a decent option among AI tools.",iOS,Web,voice mode,13
+R0268,29/01/2026,5,The explanations are clear and help me understand difficult topics.,iOS,1.2026.11,learning support,15
+R0269,2026-12-09,5,The explanations are clear and help me understand difficult topics.,Web,1.2026.12,ease of use,13
+R0270,,5,"It helps me improve the tone and grammar of my writing. Overall, this has improved my productivity.",Android,Web,file analysis,40
+R0271,2025-11-21,4,It is neither essential nor disappointing for my current needs.,Web,Web,writing assistance,23
+R0272,15/01/2025,4,I use it occasionally when I need a quick starting point. I will continue using it for selected tasks.,Android,Web,coding help,32
+R0273,"Mar 26, 2025",5,"The product is convenient for learning, planning, and everyday questions. I would recommend it to students and professionals.",Web,1.2026.11,file analysis,17
+R0274,"Jun 09, 2025",5,The explanations are clear and help me understand difficult topics.,Web,1.2026.10,speed,19
+R0275,29/04/2025,2,"Some features are helpful, but I have not explored all of them.",Android,1.2026.12,coding help,42
+R0276,2026-12-20,1,Subscription pricing feels high for the features I use.,iOS,1.2026.12,accuracy,10
+R0277,2025-05-01,4,"The product is convenient for learning, planning, and everyday questions.",iOS,1.2026.12,ease of use,33
+R0278,2026-01-04,3,,Web,1.2026.11,learning support,23
+R0279,2025-01-03,4,The explanations are clear and help me understand difficult topics. I hope the team keeps improving it.,Android,1.2026.11,learning support,2
+R0280,"Feb 06, 2025",4,I like how quickly it gives ideas and different ways to approach a problem.,Web,Web,coding help,14
+R0281,09/08/2026,4,"I like how quickly it gives ideas and different ways to approach a problem. Overall, this has improved my productivity.",Web,1.2026.10,voice mode,11
+R0282,17/10/2025,3,It helps me improve the tone and grammar of my writing. I would recommend it to students and professionals.,Web,Web,file analysis,0
+R0283,06/09/2025,5,It is a useful study partner for summarizing lessons and creating practice questions.,iOS,1.2026.11,ease of use,46
+R0284,"Dec 21, 2025",1,Recent responses feel repetitive and do not always follow my instructions. The experience needs to be more consistent.,Android,1.2026.12,response quality,0
+R0285,01/09/2025,3,It gives outdated information unless I verify everything myself. The experience needs to be more consistent.,Android,1.2026.11,file uploads,45
+R0286,17/01/2026,4,ChatGPT saves me hours when drafting emails and reports.,Android,1.2026.10,file analysis,32
+R0287,31/08/2025,5,"I like how quickly it gives ideas and different ways to approach a problem. Overall, this has improved my productivity.",iOS,Web,writing assistance,44
+R0288,"May 20, 2025",1,The free version has too many restrictions for regular use. I hope these issues are fixed soon.,Android,1.2026.11,file uploads,28
+R0289,01/08/2025,5,I like how quickly it gives ideas and different ways to approach a problem.,iOS,1.2026.10,voice mode,5
+R0290,2025-06-01,5,I appreciate that it can explain an answer step by step. I would recommend it to students and professionals.,iOS,Web,writing assistance,32
+R0291,"Apr 09, 2026",5,It is a useful study partner for summarizing lessons and creating practice questions. I would recommend it to students and professionals.,Android,1.2026.10,coding help,29
+R0292,2025-08-16,5,I use it every day for brainstorming and organizing my work.,iOS,1.2026.12,writing assistance,43
+R0293,2025-03-18,3,The app works as expected for basic questions and short summaries.,Android,Web,accuracy,8
+R0294,"Mar 20, 2026",5,"The coding help is excellent, especially when I need an example to get started. I hope the team keeps improving it.",Android,Web,brainstorming,43
+R0295,2025-06-02,5,"The coding help is excellent, especially when I need an example to get started. I would recommend it to students and professionals.",Web,1.2026.11,coding help,41
+R0296,2026-01-28,4,I like how quickly it gives ideas and different ways to approach a problem. I would recommend it to students and professionals.,Web,1.2026.11,brainstorming,40
+R0297,03/01/2026,3,I dislike that conversations are not always easy to organize.,iOS,1.2026.12,response quality,36
+R0298,31/01/2025,5,"I like how quickly it gives ideas and different ways to approach a problem. Overall, this has improved my productivity.",iOS,1.2026.12,writing assistance,37
+R0299,2025-02-27,1,The app freezes occasionally and I have to restart it. The experience needs to be more consistent.,iOS,1.2026.12,context handling,11
+R0300,"Jan 29, 2025",5,The ability to analyze files has made my workflow much easier.,Web,1.2026.11,voice mode,36
