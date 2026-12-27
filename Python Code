@@ -1,0 +1,115 @@
+import pandas as pd
+import random
+from datetime import datetime, timedelta
+from pathlib import Path
+
+random.seed(42)
+
+positive = [
+    "ChatGPT saves me hours when drafting emails and reports.",
+    "The explanations are clear and help me understand difficult topics.",
+    "I use it every day for brainstorming and organizing my work.",
+    "The interface is simple and the responses are usually relevant.",
+    "It is a useful study partner for summarizing lessons and creating practice questions.",
+    "The coding help is excellent, especially when I need an example to get started.",
+    "I like how quickly it gives ideas and different ways to approach a problem.",
+    "The voice conversation feature makes asking questions feel natural.",
+    "It helps me improve the tone and grammar of my writing.",
+    "The ability to analyze files has made my workflow much easier.",
+    "I appreciate that it can explain an answer step by step.",
+    "The product is convenient for learning, planning, and everyday questions."
+]
+negative = [
+    "The answers sometimes sound confident but contain incorrect information.",
+    "I keep reaching usage limits when I need the tool for work.",
+    "The app freezes occasionally and I have to restart it.",
+    "Recent responses feel repetitive and do not always follow my instructions.",
+    "File uploads fail sometimes, which interrupts my work.",
+    "The free version has too many restrictions for regular use.",
+    "It gives outdated information unless I verify everything myself.",
+    "The mobile app drains my battery and can be slow to load.",
+    "I dislike that conversations are not always easy to organize.",
+    "The response quality varies a lot between sessions.",
+    "It sometimes misunderstands context from earlier messages.",
+    "Subscription pricing feels high for the features I use."
+]
+neutral = [
+    "It is a useful tool, although I still check important answers elsewhere.",
+    "The app works as expected for basic questions and short summaries.",
+    "I use it occasionally when I need a quick starting point.",
+    "Some features are helpful, but I have not explored all of them.",
+    "The experience is average; it depends on the type of question.",
+    "It can help with simple tasks, but complex requests need follow-up prompts.",
+    "The interface is straightforward and the main features are easy to find.",
+    "I have mixed experiences with accuracy and response speed.",
+    "It is neither essential nor disappointing for my current needs.",
+    "The latest update changed a few things, and I am still getting used to it."
+]
+
+positive_topics = ["writing assistance", "learning support", "coding help", "speed", "ease of use", "voice mode", "file analysis", "brainstorming"]
+negative_topics = ["accuracy", "usage limits", "app performance", "context handling", "file uploads", "pricing", "response quality", "organization"]
+platforms = ["Android", "iOS", "Web"]
+versions = ["1.2026.10", "1.2026.11", "1.2026.12", "Web"]
+
+rows = []
+start = datetime(2025, 1, 1)
+for i in range(1, 301):
+    sentiment = random.choices(["Positive", "Neutral", "Negative"], weights=[0.52, 0.20, 0.28])[0]
+    if sentiment == "Positive":
+        review = random.choice(positive)
+        rating = random.choices([5, 4, 3], weights=[0.62, 0.33, 0.05])[0]
+        topic = random.choice(positive_topics)
+    elif sentiment == "Negative":
+        review = random.choice(negative)
+        rating = random.choices([1, 2, 3, 4], weights=[0.38, 0.38, 0.20, 0.04])[0]
+        topic = random.choice(negative_topics)
+    else:
+        review = random.choice(neutral)
+        rating = random.choices([2, 3, 4, 5], weights=[0.08, 0.58, 0.30, 0.04])[0]
+        topic = random.choice(positive_topics + negative_topics)
+
+    # Add realistic variation in wording and review length.
+    additions = {
+        "Positive": [" Overall, this has improved my productivity.", " I would recommend it to students and professionals.", " I hope the team keeps improving it."],
+        "Negative": [" I hope these issues are fixed soon.", " This makes it difficult to rely on it.", " The experience needs to be more consistent."],
+        "Neutral": [" I will continue using it for selected tasks.", " There is room for improvement.", " It is a decent option among AI tools."]
+    }
+    if random.random() < 0.55:
+        review += random.choice(additions[sentiment])
+
+    dt = start + timedelta(days=random.randint(0, 725))
+    date_format = random.choice(["%Y-%m-%d", "%d/%m/%Y", "%b %d, %Y"])
+    date_value = dt.strftime(date_format)
+
+    rows.append({
+        "Review_ID": f"R{i:04d}",
+        "Review_Date": date_value,
+        "Rating": str(rating) if random.random() < 0.35 else rating,
+        "Review_Text": review,
+        "Platform": random.choice(platforms),
+        "App_Version": random.choice(versions),
+        "Mentioned_Feature": topic,
+        "Helpful_Votes": random.randint(0, 48)
+    })
+
+df = pd.DataFrame(rows)
+
+# Introduce a small number of realistic raw-data quality issues for cleaning practice.
+for idx in random.sample(range(len(df)), 8):
+    df.loc[idx, "Review_Text"] = None
+for idx in random.sample(range(len(df)), 5):
+    df.loc[idx, "Review_Date"] = None
+for idx in random.sample(range(len(df)), 4):
+    df.loc[idx, "Rating"] = None
+
+# A few inconsistent whitespace entries.
+for idx in random.sample(range(len(df)), 8):
+    if pd.notna(df.loc[idx, "Review_Text"]):
+        df.loc[idx, "Review_Text"] = "  " + df.loc[idx, "Review_Text"] + "  "
+
+out = Path("/mnt/data/chatgpt_customer_reviews_dataset.csv")
+df.to_csv(out, index=False, encoding="utf-8-sig")
+
+print(f"Created: {out}")
+print(f"Rows: {len(df)} | Columns: {len(df.columns)}")
+print(df.head(5).to_string(index=False))
